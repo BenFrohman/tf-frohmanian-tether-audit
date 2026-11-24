@@ -1,0 +1,40 @@
+# Copyright (c) 2026 Benjamin Stanley Frohman. All rights reserved.
+# Released under Apache 2.0 license as described in the file LICENSE.
+# Authors: Benjamin Stanley Frohman
+#
+# Build the paper PDF from paper/tf-frohmanian-tether-audit.tex and upload it
+# as a CI artifact. The official PDF is this artifact, named with the run id
+# and attempt, not a locally built copy.
+
+name: Paper PDF
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build paper PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: tf-frohmanian-tether-audit.tex
+          working_directory: paper
+
+      - name: Upload paper PDF artifact
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: paper-pdf-run${{ github.run_id }}-attempt${{ github.run_attempt }}
+          path: |
+            paper/tf-frohmanian-tether-audit.pdf
+            paper/tf-frohmanian-tether-audit.tex
+          if-no-files-found: warn
