@@ -1,5 +1,10 @@
 # TF Frohmanian Tether: Lean audit of the TF kernels
 
+[![Layout and headers](https://github.com/BenFrohman/./actions/workflows/layout.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/layout.yml) [![Lean kernel certificate](https://github.com/BenFrohman/./actions/workflows/lean-kernel.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/lean-kernel.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-brightgreen.svg)](https://orcid.org/0009-0006-7068-3718)
+
+Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
+
+
 Copyright (c) 2026 Benjamin Stanley Frohman
 ([ORCID 0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718)).
 Lean code: Apache-2.0 (see `LICENSE`, `NOTICE`). Paper in `paper/`: CC-BY-4.0.
