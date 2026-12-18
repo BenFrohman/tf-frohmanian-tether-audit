@@ -26,11 +26,7 @@ $\mathbb{R}^3$ or $\mathbb{T}^3$.
 
 ## What is NOT proved
 
-**This is not a regularity result.** Nothing here proves global regularity,
-a blow-up criterion, or any bound for Navier–Stokes solutions. In particular,
-the velocity–vorticity (Beltrami) alignment $u\parallel\omega$ and the
-Constantin–Fefferman / Beirão da Veiga–Berselli direction condition
-$\vert \sin\theta\vert \le C\vert x-y\vert ^{1/2}$ are **not** proved for every solution.
+This repository audits exact algebraic identities for the TF kernels; global regularity, blow-up criteria, velocity–vorticity (Beltrami) alignment $u\parallel\omega$, and the Constantin–Fefferman / Beirão da Veiga–Berselli direction condition $\vert \sin\theta\vert \le C\vert x-y\vert ^{1/2}$ are not proved here.
 
 ## What is proved (Lean names)
 
